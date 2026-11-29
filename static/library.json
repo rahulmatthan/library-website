@@ -1,5 +1,5 @@
 {
- "count": 329,
+ "count": 333,
  "books": [
   {
    "id": "1929",
@@ -538,6 +538,25 @@
    "summary": "Part writing manual, part memoir on the writing life, offering practical craft advice alongside candid reflection on self-doubt, perfectionism, and persistence. The title comes from Lamott's father's advice to a panicked child facing a huge school report—to take it \"bird by bird\"—and stands for her core counsel to work in small pieces and tolerate the \"shitty first draft.\""
   },
   {
+   "id": "birth-of-a-nation",
+   "title": "Birth of a Nation",
+   "authors": [
+    "Josy Joseph"
+   ],
+   "genre": "non-fiction",
+   "subgenre": "history",
+   "subgenreLabel": "History",
+   "region": "india",
+   "shelfNum": 3,
+   "zone": "2 History",
+   "completed": null,
+   "cover": "covers/birth-of-a-nation.jpg",
+   "coverThumb": "covers_thumb/birth-of-a-nation.jpg",
+   "spineColor": "#df8b91",
+   "coverRemote": "https://m.media-amazon.com/images/P/937985482X.01._SCLZZZZZZZ_.jpg",
+   "summary": ""
+  },
+  {
    "id": "blue",
    "title": "Blue",
    "authors": [
@@ -785,6 +804,25 @@
    "summary": "A foundational work of internet law arguing that in cyberspace \"code is law\"—that the software and hardware architecture of the digital world regulates behaviour as powerfully as any statute. Lessig warns that the early internet's openness was not inevitable and that commercial and governmental pressures could quietly re-engineer it toward control, making the case that we must consciously choose the values we build into the network."
   },
   {
+   "id": "computing-in-the-age-of-decolonisation",
+   "title": "Computing in the Age of Decolonisation",
+   "authors": [
+    "Dwaipayan Banerjee"
+   ],
+   "genre": "non-fiction",
+   "subgenre": "technology",
+   "subgenreLabel": "Technology",
+   "region": null,
+   "shelfNum": 2,
+   "zone": "1 STEM",
+   "completed": null,
+   "cover": "covers/computing-in-the-age-of-decolonisation.jpg",
+   "coverThumb": "covers_thumb/computing-in-the-age-of-decolonisation.jpg",
+   "spineColor": "#dab96a",
+   "coverRemote": "https://m.media-amazon.com/images/I/817dRyK7GAL._SL1500_.jpg",
+   "summary": ""
+  },
+  {
    "id": "congress-radio",
    "title": "Congress Radio",
    "authors": [
@@ -900,6 +938,25 @@
    "spineColor": "#1e2416",
    "coverRemote": "https://m.media-amazon.com/images/I/51FDX5fKj-L._SL1000_.jpg",
    "summary": "The story of cDc, one of the most influential and longest-running hacker groups in American history, emerging from Lubbock, Texas, in the 1980s and evolving from prankster tech enthusiasts into ethical pioneers of hacktivism. Menn recounts how they invented the concept of hacktivism, created tools like Back Orifice to expose security flaws, and launched movements like Hacktivismo to defend free expression online. Along the way, members influenced cybersecurity policy at the highest levels, helped shape privacy projects like Tor, and built a legacy of activism and moral reflection in the internet age. Drawing from in-depth reporting and personal profiles, the book shows how mischievous outsiders eventually became \"graybeards\"—trusted advisors to governments and tech organisations—and argues that their blend of technical audacity and ethical purpose offers invaluable lessons for steering technology toward the public good."
+  },
+  {
+   "id": "dd-kosambi",
+   "title": "D.D. Kosambi",
+   "authors": [
+    "Ram Ramaswamy"
+   ],
+   "genre": "non-fiction",
+   "subgenre": "biography",
+   "subgenreLabel": "Biography",
+   "region": "india",
+   "shelfNum": 4,
+   "zone": "2 History",
+   "completed": null,
+   "cover": "covers/dd-kosambi.jpg",
+   "coverThumb": "covers_thumb/dd-kosambi.jpg",
+   "spineColor": "#4b2f18",
+   "coverRemote": "https://m.media-amazon.com/images/I/81aQyCGeO9L.jpg",
+   "summary": ""
   },
   {
    "id": "dangerous-miracle",
@@ -1214,7 +1271,7 @@
    "genre": "non-fiction",
    "subgenre": "biography",
    "subgenreLabel": "Biography",
-   "region": "world",
+   "region": "india",
    "shelfNum": 4,
    "zone": "2 History",
    "completed": null,
@@ -4673,6 +4730,25 @@
    "summary": "The story of Bell Labs, the legendary research institution that produced many of the 20th century’s most important innovations, including the transistor, the laser, information theory, and the foundations of the digital age. Gertner traces how the unique structure of Bell Labs—its mix of scientists, engineers, and visionaries working under one roof with long-term funding from AT&T’s monopoly profits—created a model for collaborative innovation. The book profiles key figures like Claude Shannon, William Shockley, and Mervin Kelly, showing how their discoveries transformed technology, business, and society. It also examines why such an institution is difficult to replicate today, as corporate research has shifted toward short-term returns."
   },
   {
+   "id": "the-ideas-that-shaped-modern-india-and-its-economy",
+   "title": "The Ideas That Shaped Modern India and Its Economy",
+   "authors": [
+    "Niranjan Rajadhyaksha"
+   ],
+   "genre": "non-fiction",
+   "subgenre": "economics",
+   "subgenreLabel": "Economics",
+   "region": null,
+   "shelfNum": 7,
+   "zone": "3 Society",
+   "completed": null,
+   "cover": "covers/the-ideas-that-shaped-modern-india-and-its-economy.jpg",
+   "coverThumb": "covers_thumb/the-ideas-that-shaped-modern-india-and-its-economy.jpg",
+   "spineColor": "#b1a28a",
+   "coverRemote": "https://m.media-amazon.com/images/I/71NKwh2eqfL._SL1500_.jpg",
+   "summary": ""
+  },
+  {
    "id": "the-identity-project",
    "title": "The Identity Project",
    "authors": [
@@ -6436,6 +6512,7 @@
       "eccentric-orbits",
       "deep-medicine",
       "dangerous-miracle",
+      "computing-in-the-age-of-decolonisation",
       "co-intelligence",
       "chaos-monkeys",
       "careless-people",
@@ -6500,6 +6577,7 @@
       "conspiracy---a-true-story-of-power-sex-and-a-billionaires-secret-plot-to-destroy",
       "congress-radio",
       "born-a-muslim",
+      "birth-of-a-nation",
       "assembling-indias-constitution"
      ]
     },
@@ -6534,6 +6612,7 @@
       "iconoclast",
       "engineering-a-nation",
       "edison",
+      "dd-kosambi",
       "becoming-leonardo",
       "a-part-apart"
      ]
@@ -6636,6 +6715,7 @@
       "the-wealth-of-humans",
       "the-spider-network",
       "the-psychology-of-money",
+      "the-ideas-that-shaped-modern-india-and-its-economy",
       "power-and-progress",
       "nudge",
       "invisible-women",
