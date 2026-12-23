@@ -454,7 +454,7 @@
    "region": "india",
    "shelfNum": 3,
    "zone": "2 History",
-   "completed": null,
+   "completed": "2026-07-01",
    "cover": "covers/assembling-indias-constitution.jpg",
    "coverThumb": "covers_thumb/assembling-indias-constitution.jpg",
    "spineColor": "#40cad1",
@@ -6555,6 +6555,7 @@
      "label": "03 · History",
      "bookIds": [
       "the-conscience-network",
+      "assembling-indias-constitution",
       "1929",
       "india-after-gandhi",
       "vienna",
@@ -6598,8 +6599,7 @@
       "conspiracy---a-true-story-of-power-sex-and-a-billionaires-secret-plot-to-destroy",
       "congress-radio",
       "born-a-muslim",
-      "birth-of-a-nation",
-      "assembling-indias-constitution"
+      "birth-of-a-nation"
      ]
     },
     {
