@@ -1,5 +1,5 @@
 {
- "count": 336,
+ "count": 337,
  "books": [
   {
    "id": "1491",
@@ -3333,6 +3333,25 @@
    "summary": "Six Degrees: The Science of a Connected Age examines the science of networks, explaining how seemingly small, local interactions can generate large-scale patterns across society, biology, and technology. Drawing on examples from the spread of diseases, the functioning of the internet, corporate structures, and social movements, Watts shows how networks follow certain mathematical principles that determine their robustness, vulnerability, and capacity for rapid information or contagion flow. He builds on the “small world” concept—popularized by the idea of six degrees of separation—to reveal that many complex systems share common underlying structures, whether social, biological, or technological. The book argues that understanding these principles allows us to predict and sometimes even control how innovations, behaviors, or crises ripple across the world."
   },
   {
+   "id": "solidgoldmagikarp",
+   "title": "SolidGoldMagikarp",
+   "authors": [
+    "Matthew Watkins"
+   ],
+   "genre": "non-fiction",
+   "subgenre": "technology",
+   "subgenreLabel": "Technology",
+   "region": null,
+   "shelfNum": 2,
+   "zone": "1 STEM",
+   "completed": "2026-09-01",
+   "cover": "covers/solidgoldmagikarp.jpg",
+   "coverThumb": "covers_thumb/solidgoldmagikarp.jpg",
+   "spineColor": "#4f4230",
+   "coverRemote": "https://m.media-amazon.com/images/P/1399635883.01._SCLZZZZZZZ_.jpg",
+   "summary": ""
+  },
+  {
    "id": "some-assembly-required",
    "title": "Some Assembly Required",
    "authors": [
@@ -6499,6 +6518,7 @@
       "computing-in-the-age-of-decolonisation",
       "telecom-wars",
       "the-web-beneath-the-waves",
+      "solidgoldmagikarp",
       "the-thinking-machine",
       "empire-of-ai",
       "house-of-huawei",
