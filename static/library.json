@@ -1,5 +1,5 @@
 {
- "count": 337,
+ "count": 338,
  "books": [
   {
    "id": "1491",
@@ -5015,6 +5015,25 @@
    "summary": "A comprehensive biography of the Indian trade unionist, socialist leader, and politician who rose from humble beginnings to become a central figure in Indian public life. The book traces Fernandes’s early struggles as a labour organiser in Mumbai, his role in building powerful unions, and his transformation into a fiery opposition leader against Indira Gandhi during the Emergency. It explores his maverick political career—his tenure as a minister in multiple governments, his controversial decisions, such as during the Kargil War as Defence Minister, and his complex ideological journey from socialism to alliances with the BJP. Ramagundam situates Fernandes within the broader shifts of Indian politics, from socialist movements and coalition governments to the rise of Hindutva, presenting him as both an icon of dissent and a symbol of contradictions."
   },
   {
+   "id": "the-liver-doctor",
+   "title": "The Liver Doctor",
+   "authors": [
+    "Cyriac Abby Philips"
+   ],
+   "genre": "non-fiction",
+   "subgenre": "science",
+   "subgenreLabel": "Science",
+   "region": null,
+   "shelfNum": 1,
+   "zone": "1 STEM",
+   "completed": "2026-11-01",
+   "cover": "covers/the-liver-doctor.jpg",
+   "coverThumb": "covers_thumb/the-liver-doctor.jpg",
+   "spineColor": "#a27171",
+   "coverRemote": "https://m.media-amazon.com/images/P/9365695236.01._SCLZZZZZZZ_.jpg",
+   "summary": ""
+  },
+  {
    "id": "the-making-of-aadhaar",
    "title": "The Making of Aadhaar",
    "authors": [
@@ -6456,6 +6475,7 @@
      "label": "01 · Science",
      "bookIds": [
       "brilliant-blunders",
+      "the-liver-doctor",
       "the-second-kind-of-impossible",
       "other-minds",
       "on-the-future-of-species",
