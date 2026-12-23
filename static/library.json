@@ -1,5 +1,5 @@
 {
- "count": 335,
+ "count": 336,
  "books": [
   {
    "id": "1491",
@@ -5397,6 +5397,25 @@
    "summary": "Steinhardt, a Princeton theoretical physicist, recounts his search for quasicrystals. These are solids whose atoms form orderly patterns that never repeat and show symmetries, such as fivefold, that crystallography had ruled out. In 1984 he and Dov Levine named and theorised them, after Dan Shechtman had observed one in the laboratory. Steinhardt then asks whether they could occur in nature. His search leads to Luca Bindi's mineral collection in Florence, and then to a 2011 expedition to Chukotka in Russia, seeking the source of a meteorite fragment. The book shows how something judged impossible can be overturned by evidence."
   },
   {
+   "id": "the-secret-master",
+   "title": "The Secret Master",
+   "authors": [
+    "Sumana Ramanan"
+   ],
+   "genre": "non-fiction",
+   "subgenre": "biography",
+   "subgenreLabel": "Biography",
+   "region": "india",
+   "shelfNum": 4,
+   "zone": "2 History",
+   "completed": "2026-05-01",
+   "cover": "covers/the-secret-master.jpg",
+   "coverThumb": "covers_thumb/the-secret-master.jpg",
+   "spineColor": "#20241e",
+   "coverRemote": "https://m.media-amazon.com/images/I/71IkXcXuypL._SL1500_.jpg",
+   "summary": ""
+  },
+  {
    "id": "the-seventh-sense",
    "title": "The Seventh Sense",
    "authors": [
@@ -6628,6 +6647,7 @@
      "bookIds": [
       "a-man-for-all-seasons",
       "dd-kosambi",
+      "the-secret-master",
       "made-in-india",
       "indira-gandhi-and-the-years-that-transformed-india",
       "a-promised-land",
