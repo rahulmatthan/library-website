@@ -970,12 +970,12 @@
    "region": "india",
    "shelfNum": 4,
    "zone": "2 History",
-   "completed": "2026-11-01",
+   "completed": "2026-12-01",
    "cover": "covers/dd-kosambi.jpg",
    "coverThumb": "covers_thumb/dd-kosambi.jpg",
    "spineColor": "#4b2f18",
    "coverRemote": "https://m.media-amazon.com/images/I/81aQyCGeO9L.jpg",
-   "summary": ""
+   "summary": "A biography of Damodar Dharmanand Kosambi (1907–1966), the mathematician, historian, numismatist and political thinker, written by the mathematical physicist Ram Ramaswamy. It follows him from his upbringing, including his father Dharmanand Kosambi's influence, through Fergusson College in Pune and the Tata Institute of Fundamental Research, where he was dismissed in 1962. The book covers his work in statistics and genetics, his Marxist reading of early Indian history, and his part in the peace movement. It also looks at his difficult temperament and his late, unsuccessful attempt on the Riemann Hypothesis."
   },
   {
    "id": "dangerous-miracle",
@@ -6645,8 +6645,8 @@
      "key": "biography",
      "label": "04 · Biography",
      "bookIds": [
-      "a-man-for-all-seasons",
       "dd-kosambi",
+      "a-man-for-all-seasons",
       "the-secret-master",
       "made-in-india",
       "indira-gandhi-and-the-years-that-transformed-india",
