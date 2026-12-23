@@ -1,6 +1,25 @@
 {
- "count": 334,
+ "count": 335,
  "books": [
+  {
+   "id": "1491",
+   "title": "1491",
+   "authors": [
+    "Charles C. Mann"
+   ],
+   "genre": "non-fiction",
+   "subgenre": "history",
+   "subgenreLabel": "History",
+   "region": "world",
+   "shelfNum": 3,
+   "zone": "2 History",
+   "completed": null,
+   "cover": "covers/1491.jpg",
+   "coverThumb": "covers_thumb/1491.jpg",
+   "spineColor": "#d5b65f",
+   "coverRemote": "https://m.media-amazon.com/images/I/71c-rUSbwYL._SL1416_.jpg",
+   "summary": ""
+  },
   {
    "id": "1929",
    "title": "1929",
@@ -6599,7 +6618,8 @@
       "conspiracy---a-true-story-of-power-sex-and-a-billionaires-secret-plot-to-destroy",
       "congress-radio",
       "born-a-muslim",
-      "birth-of-a-nation"
+      "birth-of-a-nation",
+      "1491"
      ]
     },
     {
