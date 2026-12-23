@@ -1,5 +1,5 @@
 {
- "count": 333,
+ "count": 334,
  "books": [
   {
    "id": "1929",
@@ -5892,6 +5892,26 @@
    "summary": "Uncivil Agreement explores how American political polarisation has deepened, not just because of policy disagreements, but because politics has become tied to people’s social and personal identities. Mason shows that over the past few decades, partisan divisions have increasingly overlapped with racial, religious, geographic, and cultural identities, creating what she calls “mega-identities.” This alignment means that political conflict now feels like an attack on one’s core self rather than just a debate over issues, leading to stronger partisan loyalty, hostility toward the other side, and less willingness to compromise. The book draws on political science research to explain how identity-driven polarisation has transformed American democracy into a more tribal and emotionally charged contest."
   },
   {
+   "id": "unit-x",
+   "title": "Unit X",
+   "authors": [
+    "Raj M. Shah",
+    "Christopher Kirchhoff"
+   ],
+   "genre": "non-fiction",
+   "subgenre": "technology",
+   "subgenreLabel": "Technology",
+   "region": "world",
+   "shelfNum": 2,
+   "zone": "1 STEM",
+   "completed": "2026-12-23",
+   "cover": "covers/unit-x.jpg",
+   "coverThumb": "covers_thumb/unit-x.jpg",
+   "spineColor": "#523c3a",
+   "coverRemote": "https://m.media-amazon.com/images/I/71xH7AfgSJL._SL1500_.jpg",
+   "summary": "Unit X examines how a single, cohesive, mission-driven unit within an organization can dramatically outperform traditionally structured teams by combining autonomy, accountability, experimentation, and a bias for rapid execution. Drawing from lessons across startups, large companies, and military-style special operations, Shah outlines how Unit X teams are deliberately small, cross-functional, protected from bureaucratic drag, and directly tied to measurable strategic outcomes, enabling them to innovate faster, iterate aggressively, learn from failure, and ship meaningful results rather than chase process compliance. The book concludes that organizational transformation does not require wholesale restructuring but rather the deliberate creation and scaling of these specialized, empowered units operating as catalysts from within."
+  },
+  {
    "id": "us-vs-them",
    "title": "Us vs. Them",
    "authors": [
@@ -6436,6 +6456,7 @@
      "key": "technology",
      "label": "02 · Technology",
      "bookIds": [
+      "unit-x",
       "apple-in-china",
       "the-web-beneath-the-waves",
       "empire-of-ai",
