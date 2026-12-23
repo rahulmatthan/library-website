@@ -834,12 +834,12 @@
    "region": null,
    "shelfNum": 2,
    "zone": "1 STEM",
-   "completed": "2026-12-01",
+   "completed": "2026-11-01",
    "cover": "covers/computing-in-the-age-of-decolonisation.jpg",
    "coverThumb": "covers_thumb/computing-in-the-age-of-decolonisation.jpg",
    "spineColor": "#dab96a",
    "coverRemote": "https://m.media-amazon.com/images/I/817dRyK7GAL._SL1500_.jpg",
-   "summary": ""
+   "summary": "Banerjee traces India's attempt, from the 1950s to the 1980s, to build its own computing industry after independence. He draws on early machines such as the TIFRAC, built at the Tata Institute of Fundamental Research, and on the difficulty of obtaining computers from the United States. He shows how Cold War geopolitics and domestic capitalism limited the project. By the late 1970s and 1980s, hopes of technological self-reliance had given way to exporting software services for quick profit. The book argues that India's later success in IT came at the cost of more autonomous hardware ambitions, which were set aside rather than fulfilled."
   },
   {
    "id": "congress-radio",
@@ -6495,8 +6495,8 @@
      "label": "02 · Technology",
      "bookIds": [
       "unit-x",
-      "computing-in-the-age-of-decolonisation",
       "apple-in-china",
+      "computing-in-the-age-of-decolonisation",
       "telecom-wars",
       "the-web-beneath-the-waves",
       "empire-of-ai",
